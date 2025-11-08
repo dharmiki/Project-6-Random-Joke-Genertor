@@ -4,6 +4,7 @@ function JokeGenerator() {
     const [joke, setJoke] = useState("Click a category below to get a joke!");
     const [loading, setLoading] = useState(false);
 
+    // DATA 
     const customJokes = {
         Lame: [
             "Why did the scarecrow win an award? Because he was outstanding in his field!",
